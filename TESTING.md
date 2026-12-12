@@ -1,0 +1,1 @@
+Static checks: unique IDs, internal anchor targets, local assets, updated metrics and contact links checked. JavaScript syntax checked with Node. Browser rendering, mobile interactions, visual regression and accessibility remain unverified; prior Chromium access was blocked.
